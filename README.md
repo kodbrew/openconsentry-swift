@@ -1,6 +1,6 @@
 # OpenConsentry for Swift
 
-> This repository is a read-only mirror of [`sdk/swift`](https://github.com/kodbrew/openconsentry/tree/master/sdk/swift) in the OpenConsentry repository, so that Swift Package Manager can install it. Open issues and pull requests [there](https://github.com/kodbrew/openconsentry).
+> Swift Package Manager installs this package from [`kodbrew/openconsentry-swift`](https://github.com/kodbrew/openconsentry-swift), a read-only copy of [`sdk/swift`](https://github.com/kodbrew/openconsentry/tree/master/sdk/swift) in the OpenConsentry repository. Open issues and pull requests in [kodbrew/openconsentry](https://github.com/kodbrew/openconsentry).
 
 A consent gate for iOS apps, using [OpenConsentry](https://github.com/kodbrew/openconsentry#readme). It shows the documents a person still has to accept, each in a reader (full screen on phones, a modal on iPad), and shows its content only after the server answers `allow`.
 
